@@ -1,0 +1,32 @@
+{
+  "name": "rhp-chat-server",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/index.ts",
+    "build": "tsc",
+    "ingest": "tsx --env-file=.env src/ingest.ts",
+    "embed": "tsx --env-file=.env src/embed-all.ts",
+    "eval": "tsx --env-file=.env src/eval.ts",
+    "feedback": "tsx --env-file=.env src/feedback-report.ts",
+    "start": "node --env-file=.env dist/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "@huggingface/transformers": "^4.3.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "msnodesqlv8": "^5.6.0",
+    "mssql": "^12.7.4",
+    "unpdf": "^1.8.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/mssql": "^12.3.0",
+    "@types/node": "^24.13.3",
+    "tsx": "^4.19.2",
+    "typescript": "~5.7.2"
+  }
+}
